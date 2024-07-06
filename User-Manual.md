@@ -2,6 +2,8 @@
 
 fmcsadminはClaris FileMaker Server管理者向けのコマンドラインツールです。LinuxだけでなくmacOSやWindowsでもご利用いただけます。
 
+<img src="https://raw.githubusercontent.com/wiki/emic/fmcsadmin/fmcsadmin-logo.png" alt="CLIでClaris FileMaker Admin APIを操作" width="300" height="200" />
+
 当初はFileMaker Cloud for AWSでfmsadminコマンドを使用できない問題を解決するために開発しましたが、現在ではFileMaker Serverに付属する純正のfmsadminコマンドにはない機能としてリモート管理機能を備えている点が特色となっています。
 
 

@@ -7,8 +7,8 @@ fmcsadminはClaris FileMaker Server管理者向けのコマンドラインツー
 当初はFileMaker Cloud for AWSでfmsadminコマンドを使用できない問題を解決するために開発しましたが、現在ではFileMaker Serverに付属する純正のfmsadminコマンドにはない機能として公開鍵認証やリモート管理機能を備えている点が特色となっています。
 
 
-## fmcsadmin 2.2.0のダウンロード
-バージョン19.6以降のClaris FileMaker Serverに対応しているfmcsadmin 2.2.0を配布しています。fmcsadmin 2.2.0のライセンスはApache License, Version 2.0です。
+## fmcsadmin 2.3.0のダウンロード
+Claris FileMaker Server 2023およびClaris FileMaker Server 2024に対応しているfmcsadmin 2.3.0を配布しています。fmcsadmin 2.3.0のライセンスはApache License, Version 2.0です。
 
 [GitHub.comからダウンロード](https://github.com/emic/fmcsadmin/releases)
 
